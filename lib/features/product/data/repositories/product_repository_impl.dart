@@ -1,7 +1,7 @@
 import 'package:dartz/dartz.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
-import '../domain/entities/product.dart';
-import '../domain/repositories/product_repository.dart';
+import '../../domain/domain/entities/product.dart';
+import '../../domain/domain/repositories/product_repository.dart';
 
 class ProductRepositoryImpl implements ProductRepository {
   final SupabaseClient supabase;

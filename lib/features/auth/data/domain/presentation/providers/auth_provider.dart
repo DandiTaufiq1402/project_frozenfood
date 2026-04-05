@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../../../../core/di/locator.dart';
-import '../../domain/usecases/login_usecase.dart';
+import '../../../../../../core/di/locator.dart';
+import '../../usecases/login_usecase.dart';
 
 class AuthNotifier extends StateNotifier<AsyncValue<void>> {
   AuthNotifier() : super(const AsyncData(null));
